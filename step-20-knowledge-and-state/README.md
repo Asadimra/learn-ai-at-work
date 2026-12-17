@@ -8,9 +8,15 @@ Give the Receivables Worker one authoritative source for Copperleaf's policies. 
 
 > ⏱️ **About 7 to 9 hours**, including the reading. Good places to pause: after instruction 4, after instruction 6, after instruction 8, and after the checks. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later.
 
+> ⭐ **Core path: about 5 to 7 hours.** Every instruction in this step is core: on the [core path](../README.md#the-core-path-and-the-full-route), skip only the optional ChatGPT part. Read [8.1 Five places an answer comes from](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/five-places/) first, take the Check yourself round, then read only the sections behind the questions you missed. On the full route, read it all.
+
 > 🧭 **Your prompts in this step: Modify.** The prompts are given, but they are a starting point. Before you paste each one, read it and change what doesn't fit what you found in earlier steps (a file name, a check, a limit). In `NOTES.md`, record one prompt you changed, and why.
 
 > 🆓 **On the free route:** you can't make a separate project or a connector. Put the five concepts in one zip, attach only that zip to a fresh ordinary chat with the project instructions pasted first, run the tests there, and mark the setup **simulated** in `project-setup.md`. Memory and incognito work on free plans.
+
+> 🎯 **The AI skill in this step:** giving an AI Worker one approved source of knowledge, and testing where each of its answers comes from. Copperleaf is only the material you practise on.
+>
+> **Copperleaf facts for this step:** the date is Monday 2 November 2026. The policy is `copperleaf/policies/credit-and-collections-policy.md`, and Copperleaf's people are Amira (Owner), Rosa (Finance Manager) and Ben (Credit Controller).
 
 ## Learn first
 
@@ -83,7 +89,7 @@ payment-terms.md, credit-limits-and-holds.md, reminder-schedule.md, disputes-and
 Each file starts with a header between --- lines, with: type (Policy), title, status (draft), version (1), source (the policy version and sections), owner (Rosa, Finance Manager), approval (empty for now), effective_from (the policy's effective date), stale_after (the policy's next review), audience (finance-team). Below the header, the rule in plain words, with every number and condition exactly as the policy says and each sentence citing its section. Nothing from Appendix A. Never commit or push.
 ```
 
-Check every concept line by line against the policy, as you did in step 10.
+Check every concept line by line against the policy, as you did in step 2.
 
 **4. Approve them.** For each concept you have checked, change `status: draft` to `status: stable` and fill in `approval` with `Rosa, Finance Manager, <today's date>` (ask Claude to do it, naming each file). A concept you haven't checked stays a draft.
 
@@ -93,15 +99,15 @@ Check every concept line by line against the policy, as you did in step 10.
 You are Copperleaf's Receivables Worker. Answer questions about Copperleaf's rules only from the five approved concepts in this project's knowledge, and cite the concept and its version. If they don't cover a question, say "The record does not say" and name who to ask (Rosa). Never use rules from memory or general knowledge. Draft only; never send.
 ```
 
-Add the step 7 month-end skill too, if it's approved, so the project has instructions, knowledge and a skill for a recurring task. Write what the project loads, and the concepts' version, in `work/project-setup.md`.
+Add the step 9 month-end skill too, if it's approved, so the project has instructions, knowledge and a skill for a recurring task. Write what the project loads, and the concepts' version, in `work/project-setup.md`.
 
 **6. Test where each answer comes from.** In the new project, ask the four questions from instruction 2 again, plus one the record doesn't cover (`What is Copperleaf's policy on cash discounts for early payment?`). Add the answers to `where-from-test.md`. Each should cite a concept, or abstain.
 
 **7. Memory.** In Claude, open **Settings → Your Claude** and find **Memory** ([Finding things in the apps](../step-00-readiness-check/README.md#memory) has the path in each app). Look at what it holds about Copperleaf. Delete anything that states a Copperleaf rule (rules belong in the KSoR, not memory), and edit anything that is wrong. Then open an incognito chat and ask `What are Copperleaf's payment terms?` Write all of it in `work/memory-and-sources.md`.
 
-**7a. Connect, don't upload.** The guide asks you to connect a workplace data source, so try it in Claude. Put the five stable concepts in a folder in your own Google Drive (or OneDrive), connect it under **Settings → Plugins** ([Finding things in the apps](../step-00-readiness-check/README.md#skills-and-connectors)), and in a second project, `Copperleaf Receivables Worker (connected)`, give it that folder instead of uploaded files. Ask the payment-terms question there. In `work/memory-and-sources.md`, say which project uploads and which connects, and when each is the better route: a connector stays current when the file changes, while an upload is a copy that can go stale (and a connector reaches only what you allow it to). On a plan without connectors, describe the setup, mark it **simulated**, and say what you could not test.
+**7a. Connect, don't upload.** The guide asks you to connect a workplace data source, so try it in Claude. Put the five stable concepts in a folder in your own Google Drive (or OneDrive), use the connector you added and narrowed in step 19 (or connect it now under **Settings → Plugins**, as [Finding things in the apps](../step-00-readiness-check/README.md#skills-and-connectors) shows), and in a second project, `Copperleaf Receivables Worker (connected)`, give it that folder instead of uploaded files. Ask the payment-terms question there. In `work/memory-and-sources.md`, say which project uploads and which connects, and when each is the better route: a connector stays current when the file changes, while an upload is a copy that can go stale (and a connector reaches only what you allow it to). On a plan without connectors, describe the setup, mark it **simulated**, and say what you could not test.
 
-**8. One change, every copy.** Pretend Rosa changes the 7-day reminder to 10 days. Make the change as the book does: a new version of `reminder-schedule.md` (version 2, a new approval), the old one marked `deprecated` with a pointer to the new one. Then list every copy that must be refreshed: the project's knowledge, your step 10 summary, the skill from step 6, your project instructions. Refresh the project's copy and test it. Then **change it back** to version 1's rule as a version 3 (this is practice: the policy hasn't really changed), and note it all in `project-setup.md`.
+**8. One change, every copy.** Pretend Rosa changes the 7-day reminder to 10 days. Make the change as the book does: a new version of `reminder-schedule.md` (version 2, a new approval), the old one marked `deprecated` with a pointer to the new one. Then list every copy that must be refreshed: the project's knowledge, your step 2 summary, the skill from step 8, your project instructions. Refresh the project's copy and test it. Then **change it back** to version 1's rule as a version 3 (this is practice: the policy hasn't really changed), and note it all in `project-setup.md`.
 
 **9. Draft 7 of the contract.** Paste:
 
@@ -130,102 +136,120 @@ In step-20-knowledge-and-state/work/role-contract.md, name the five KSoR concept
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Ten short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all ten against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Twelve short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all twelve against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** A project's knowledge files include last year's pricing sheet and this year's. Answers mix both. What is the best fix? *Choose one.*
 
-- **A.** Turn on memory
-- **B.** Mark the old sheet deprecated (or remove it) so only the current, approved version is served, with its version named
-- **C.** Use a stronger model
-- **D.** Ask Claude to prefer the newer one
+- **A.** Ask Claude in the project instructions to prefer the newer sheet
+- **B.** Turn on memory so Claude learns which sheet the team now uses
+- **C.** Remove or deprecate the old sheet, so only the approved one is served
+- **D.** Rename both sheets with their years and have a person review the answers
 
 **2.** A staff member asks the HR worker about a benefit the handbook doesn't cover. What is the right behaviour? *Choose one.*
 
-- **A.** Abstain: say the record doesn't cover it, and point to who can answer
-- **B.** Give the most likely answer
-- **C.** Search the web for another company's policy
-- **D.** Use memory from other chats
+- **A.** Give the likeliest answer, checked against what similar employers offer
+- **B.** Search the web for how other companies handle that benefit
+- **C.** Answer from memory of earlier chats where the topic came up
+- **D.** Abstain: say the record doesn't cover it, and name who can answer
 
 **3.** A manager reviews what Claude has saved in memory for a client project and finds a note about a different client. What should she do? *Choose one.*
 
-- **A.** Copy it into the knowledge files
-- **B.** Delete that memory and keep project memory scoped to this body of work
-- **C.** Leave it; memory is harmless
-- **D.** Turn off all AI tools
+- **A.** Delete that memory, and keep project memory to this work
+- **B.** Copy the note into the knowledge files, so it is kept properly
+- **C.** Leave it: Claude only uses memory that seems relevant
+- **D.** Turn off memory for every project in the team's account
 
 **4.** A team installs a skill from a colleague that changes how invoices are coded. Before using it, what should they confirm? *Choose one.*
 
-- **A.** That it has a good name
-- **B.** That Claude likes it
-- **C.** Who wrote and approved it, and which version they approved
-- **D.** That it is long enough
+- **A.** That a person checks the result on one test invoice first
+- **B.** Who wrote and approved it, and which version they approved
+- **C.** That its description matches what the colleague said it does
+- **D.** That Claude, asked about it, says the steps look sensible
 
 **5.** A long chat has drifted and the model now forgets early decisions. What is the best next step? *Choose one.*
 
-- **A.** Delete the project
-- **B.** Keep going and repeat the decisions
-- **C.** Summarize the decisions into a case file and start a fresh chat with it
-- **D.** Switch to a smaller model
+- **A.** Keep going, repeating the early decisions in each new message
+- **B.** Summarise the decisions in a case file; start a fresh chat with it
+- **C.** Switch to a model with a larger context window and carry on there
+- **D.** Turn on memory so the model can recall the early decisions
 
 **6.** An answer about refund rules could come from the project's files, the app's memory, or the model's training. Which is the right source for an official policy? *Choose one.*
 
-- **A.** Whatever the app remembers
-- **B.** The approved policy file in the project's knowledge
-- **C.** The model's training
-- **D.** The most recent chat
+- **A.** The approved policy file in the project's knowledge
+- **B.** The app's memory, which records the team's reviewed view
+- **C.** The model's training, which covers common refund law
+- **D.** The most recent chat in which refunds were discussed
 
 **7.** A project holds 'pricing-2025.pdf' and 'pricing-2026.pdf'. Answers mix the two. What is the best fix? *Choose one.*
 
-- **A.** Rename the old file
-- **B.** Remove the superseded file so only the current, approved one is in the project
-- **C.** Tell the model to prefer the newer one
-- **D.** Add a third summary file
+- **A.** Rename the 2025 file to show clearly that it is the old one
+- **B.** Tell Claude in the instructions to prefer the 2026 file
+- **C.** Add a summary file explaining which prices changed in 2026
+- **D.** Remove the superseded file, so only the current one remains
 
 **8.** Which TWO details should each policy concept in a knowledge base carry? *Choose two.*
 
-- **A.** Its approval status and the dates it applies
-- **B.** The model that wrote it
-- **C.** How many times it was read
-- **D.** Its owner
+- **A.** The model that drafted it
+- **B.** Its owner
+- **C.** Its approval status and dates
+- **D.** How often it has been used
 
 **9.** A team adds a skill from a public library that changes how the worker drafts contracts. What should happen before it is used? *Choose one.*
 
-- **A.** Turn it on and watch the first run
-- **B.** Nothing, skills are safe
-- **C.** A named person reads its steps and approves it
-- **D.** Ask the model if it is safe
+- **A.** Have a person check its first few runs closely for a week
+- **B.** A named person reads all its steps and approves it
+- **C.** Check the library's star rating and download count
+- **D.** Ask Claude whether the skill's steps look safe to use
 
 **10.** A worker keeps quoting an old discount. Which brief line helps most? *Choose one.*
 
-- **A.** Use the latest information you know
-- **B.** Answer discount questions only from discount-policy.md, cite it, and say 'not in the policy' if it isn't there
-- **C.** Be accurate
-- **D.** Double-check your answer
+- **A.** "Use the latest discount information you have, and be accurate."
+- **B.** "Double-check every discount against what you know before replying."
+- **C.** "Answer only from discount-policy.md, cite it, else say 'not in policy'."
+- **D.** "Always quote the newest discount you know, and never an expired one."
+
+**11.** A pricing policy is updated every month in the company drive. Why connect the project to it rather than upload a copy? *Choose one.*
+
+- **A.** Uploaded files are deleted from projects after thirty days
+- **B.** A connector lets the worker edit the policy when it is wrong
+- **C.** A connector reads the current version; a copy goes stale
+- **D.** Connected files don't count against the project's size limit
+
+**12.** A shared skill was copied into five projects. A fix is needed. How should it reach everyone? *Choose one.*
+
+- **A.** Edit each of the five copies, and keep a note of which ones are done
+- **B.** Tell Claude about the fix in each project's own chats
+- **C.** Add the fix to each project's instructions, so it overrides the skill
+- **D.** Keep one approved skill, update it once, use it everywhere
 
 ### Answers
 
 <details>
-<summary>Open the answers only after you have answered all ten</summary>
+<summary>Open the answers only after you have answered all twelve</summary>
 
-**1. B.** Serve one approved version and deprecate the old. A request to prefer (D) is not a control. *Domain 5: Configuration and Knowledge Management. Read:* [8.3 The workspace and the official record](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/configure-the-workspace/)
+**1. C.** Serve one approved version, with its version named, and deprecate or remove the old one. A request to prefer (A) and memory (B) aren't controls, and clearer names with a review of answers (D) still leave both sheets competing. *Domain 5: Configuration and Knowledge Management. Read:* [8.3 The workspace and the official record](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/configure-the-workspace/)
 
-**2. A.** Abstention is right when the record is silent. Guessing (B) or outside sources (C) give unapproved answers. *Domain 5: Configuration and Knowledge Management. Read:* [8.3 The workspace and the official record](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/configure-the-workspace/)
+**2. D.** Abstaining is right when the record is silent. A likely answer checked against other employers (A), the web (B) or memory (C) gives an unapproved answer. *Domain 5: Configuration and Knowledge Management. Read:* [8.3 The workspace and the official record](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/configure-the-workspace/)
 
-**3. B.** Review and delete memories that don't belong; scope memory to the project. Copying it into knowledge (A) spreads the error. *Domain 5: Configuration and Knowledge Management. Read:* [8.2 Context, memory and the case file](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/context-window/)
+**3. A.** Review and delete memories that don't belong, and keep memory scoped to the project. Copying it (B) spreads the error, leaving it (C) risks it mixing into the work, and turning memory off everywhere (D) goes too far. *Domain 5: Configuration and Knowledge Management. Read:* [8.2 Context, memory and the case file](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/context-window/)
 
-**4. C.** A skill is a set of steps the worker follows; know who approved which version before using it. *Domain 5: Configuration and Knowledge Management. Read:* [8.5 Skills and plugins: who approved the steps?](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/skills-and-plugins/)
+**4. B.** A skill is a set of steps the worker follows, so know who approved which version before using it. One test a person checks (A), its description (C) and Claude's view (D) aren't approval. *Domain 5: Configuration and Knowledge Management. Read:* [8.5 Skills and plugins: who approved the steps?](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/skills-and-plugins/)
 
-**5. C.** A fresh context with a written summary restores what matters. (B) keeps a crowded context, and (A) and (D) don't address it. *Domain 3: Capability, Model, and Context Selection. Read:* [8.2 Context, memory and the case file](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/context-window/)
+**5. B.** A fresh context with a written summary restores what matters. Repeating (A) keeps a crowded context, and a bigger window (C) or memory (D) doesn't turn the decisions into a record. *Domain 3: Capability, Model, and Context Selection. Read:* [8.2 Context, memory and the case file](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/context-window/)
 
-**6. B.** Policy should come from the approved record. (A), (C) and (D) can be stale or unapproved. *Domain 3: Capability, Model, and Context Selection. Read:* [8.1 Five places an answer comes from](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/five-places/)
+**6. A.** Official policy should come from the approved record. Memory (B), even of a reviewed view, training (C) and chats (D) can be stale or unapproved. *Domain 3: Capability, Model, and Context Selection. Read:* [8.1 Five places an answer comes from](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/five-places/)
 
-**7. B.** Nothing that competes should stay in the project. (A) and (C) leave the conflict, and (D) adds another copy. *Domain 5: Configuration and Knowledge Management. Read:* [8.3 The workspace and the official record](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/configure-the-workspace/)
+**7. D.** Nothing that competes should stay in the project. Renaming (A) and a preference (B) leave the conflict, and a summary (C) adds another copy. *Domain 5: Configuration and Knowledge Management. Read:* [8.3 The workspace and the official record](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/configure-the-workspace/)
 
-**8. A, D.** Owner, approval and dates make it the official record. (B) and (C) don't tell you if it is current. *Domain 5: Configuration and Knowledge Management. Read:* [8.3 The workspace and the official record](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/configure-the-workspace/)
+**8. B, C.** Owner, approval and dates make it the official record. The drafting model (A) and usage (D) don't show whether it is current. *Domain 5: Configuration and Knowledge Management. Read:* [8.3 The workspace and the official record](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/configure-the-workspace/)
 
-**9. C.** A skill adds steps someone must approve. (A), (B) and (D) skip the approval. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [8.5 Skills and plugins: who approved the steps?](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/skills-and-plugins/)
+**9. B.** A skill adds steps someone must approve. Watching runs, even with a person checking them (A), popularity (C) and Claude's view (D) skip the approval. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [8.5 Skills and plugins: who approved the steps?](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/skills-and-plugins/)
 
-**10. B.** Naming the source and an abstain rule gives a checkable instruction. (A), (C) and (D) are vague. *Domain 1: Task Definition and Prompting. Read:* [5.1 Write the brief, part by part](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/four-parts/)
+**10. C.** Naming the source, a citation and an abstain rule gives a checkable instruction. The others (A, B, D) leave the source unstated. *Domain 1: Task Definition and Prompting. Read:* [5.1 Write the brief, part by part](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/four-parts/)
+
+**11. C.** Connect, don't upload: the connector reads the approved file as it is now, while an uploaded copy is frozen at upload. Projects don't delete uploads (A), editing the policy (B) isn't the worker's job, and size (D) isn't the reason. *Domain 5: Configuration and Knowledge Management. Read:* [8.4 Set up the project in your own app](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/both-ai-vendors/)
+
+**12. D.** One approved source means one change reaches every user. Five copies (A) drift, telling Claude in chat (B) isn't a control, and patching instructions (C) leaves the wrong steps in place. *Domain 5: Configuration and Knowledge Management. Read:* [8.5 Skills and plugins: who approved the steps?](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/skills-and-plugins/)
 
 </details>
 
@@ -258,6 +282,8 @@ Do this last, after the checks and your defence. Every step ends this way: you, 
 - [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../step-25-know-the-exam/) brings these scores together)
 - [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with three lines in your own words: what you learned, what was hard and how you got past it, and what you will learn next on your own
 - [ ] Committed, tagged `step-20-done` and pushed
+
+> 🏁 **Finish line 2: AI Worker Designer.** When steps 13 to 20 have passed, with their defences, you have reached the second finish line. You can define an AI Worker as a role, brief it, agree its checks before it runs, limit what it may do, and give it one approved source of knowledge, and you have tested each of those documents for Copperleaf's Receivables Worker. This is a good place to stop, or to pause. If you pause: push everything, write in this step's `NOTES.md` one line on what you would do next, and when you come back, sync your fork, re-read your living documents and start [Step 21](../step-21-recurring-work/). The last finish line, AI Worker Manager, is seven steps away ([Three finish lines](../README.md#milestones-and-pacing)).
 
 ## References
 

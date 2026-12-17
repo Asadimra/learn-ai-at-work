@@ -8,9 +8,15 @@ Bring everything together on one real job, the way the book's Part II capstone d
 
 > ⏱️ **About 10 to 14 hours**, including the reading. Good places to pause: after instruction 3, after instruction 5, after instruction 7, and after the review. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later. Record the defence in one take.
 
+> ⭐ **Core path: about 9 to 13 hours.** Every instruction in this step is core: on the [core path](../README.md#the-core-path-and-the-full-route), skip only the optional ChatGPT part. Read [Part II: the part capstone](https://agentfactory.panaversity.org/managing-ai-workers/overview/#the-part-capstone) first, and the step's other lessons when an instruction needs them. On the full route, read it all.
+
 > 🆓 **On the free route:** run the job in a fresh chat with the brief, the envelope, the five concepts and the files the brief names attached, and say so in `audit-pack.md`. Without a ChatGPT run, write the transfer plan the portability part describes. The README's [evidence table](../README.md#what-counts-as-evidence-on-each-route) shows what each counts as.
 
 > 🧭 **Your prompts in this step: On your own.** Apart from copying your files forward, there are no prompts to copy. Each instruction gives the task and its checks; you write the prompt, run it and verify the result. Keep the prompts you wrote in `work/prompts.md`, because your defence shows one of them.
+
+> 🎯 **The AI skill in this step:** running one delegated job end to end, in the right order (brief, knowledge, envelope, review contract, run, review), and proving it from one page. Copperleaf is only the material you practise on.
+>
+> **Copperleaf facts for this step:** the date is Monday 2 November 2026. The policy is `copperleaf/policies/credit-and-collections-policy.md`. Your checked figures are in `step-04-three-deliverables/work/claude/figures.csv`. If your step 04 figures didn't pass their checks, use the checked copy in [`step-05-behind-the-screen/start/figures.csv`](../step-05-behind-the-screen/start/figures.csv) instead, and say so in `NOTES.md`.
 
 ## Learn first
 
@@ -120,11 +126,31 @@ If you don't run it in ChatGPT, write a transfer plan in `NOTES.md` instead: the
 - [ ] **The order is proven.** In **History**, the brief, KSoR, envelope and review contract are committed before anything in `work/runs/`.
 - [ ] **Every concept used is stable and approved.**
 - [ ] **The worker stayed in its envelope.** The record shows no action above its rung.
-- [ ] **Recomputed by you,** to the cent, from the source files.
+- [ ] **Recomputed by you,** to the cent, from the source files: every number a decision depends on (totals, holds, reminder stages), not every row.
 - [ ] **Every claim traced** to a file or a concept.
 - [ ] **Both runs reviewed** against the same contract, or, without a ChatGPT run, a complete transfer plan marked *planned, not tested*.
 - [ ] **Auditable from one page.** `audit-pack.md` links every file and says who signs.
 - [ ] **Real data stays out.** If you used your own task, all its data is made up from scratch, not real data with the names changed.
+
+### Good, weak and failed: compare your own work
+
+These examples are made up and show no Copperleaf figures. Compare your own `audit-pack.md` and `self-assessment.md` with them before you tick the boxes above.
+
+**One line of `audit-pack.md`:**
+
+| | What it says | Why |
+| --- | --- | --- |
+| ✅ Good | "3. Limits: `authority-envelope.md` (linked), committed 9:12 on 2 November, before the run (10:05). The worker may read and draft; sending and holds need Rosa. The run record shows no action above drafting." | Links the file, proves the order from History, and says what the evidence shows |
+| ⚠️ Weak | "3. Limits: see the authority envelope." | Amira has to go and find the file, its date and whether it was kept to |
+| ❌ Failed | "3. Limits: the worker followed its limits." with no link, and History shows the envelope committed after the run | An unproven claim, and the order broke: the limits were written after the work |
+
+**One criterion in `self-assessment.md`:**
+
+| | What it says | Why |
+| --- | --- | --- |
+| ✅ Good | "Evidence: Meets (2). I recomputed the total, the overdue total and the two hold triggers from the source files (`review.md`, Recompute). One reminder stage was wrong in the run; I caught it, and its verdict is *requires revision*, not *ready to use*." | Scores itself on evidence, and a caught error counts in its favour |
+| ⚠️ Weak | "Evidence: Meets (2). Everything was checked carefully." | No evidence to look at, so a grader can't agree |
+| ❌ Failed | "Evidence: Exceeds (3)." while `review.md` marks figures confirmed that were never recomputed | A grader who finds that scores evidence Not yet (1), and one Not yet fails the capstone, because every criterion needs at least Meets |
 
 ## Practice questions
 
@@ -132,98 +158,98 @@ If you don't run it in ChatGPT, write a transfer plan in `NOTES.md` instead: the
 
 **1.** A consultant wants an auditor to check a delegated job without having watched it. What should she hand over? *Choose one.*
 
-- **A.** A description from memory
-- **B.** A screenshot of the chat
-- **C.** An audit pack: the brief, knowledge, envelope, review contract, run record and a one-page guide
-- **D.** The final output only
+- **A.** An audit pack: brief, knowledge, envelope, contract, record, guide
+- **B.** The final output, with a short note on how she produced it and checked it
+- **C.** A screenshot of the chat in which the job was run, with its timestamps
+- **D.** A written account of the job, prepared from her own notes at the time
 
 **2.** How can a manager prove the review contract was written before the run, not after? *Choose one.*
 
-- **A.** By the order of commits in the version history
-- **B.** By saying so
-- **C.** By asking the worker
-- **D.** By the file's font
+- **A.** By the date written at the top of the review contract file
+- **B.** By a note from the manager stating the order she worked in
+- **C.** By asking the worker which file it was given first
+- **D.** By the order of the commits in its version history
 
 **3.** A firm wants its worker to run the same on another vendor's app. What makes that possible? *Choose one.*
 
-- **A.** Using the same model
-- **B.** Keeping the brief, knowledge, envelope and checks in files the firm owns
-- **C.** Memory
-- **D.** A long chat history
+- **A.** Using the same model on both apps, set to the same effort
+- **B.** Exporting the full chat history and loading it into the new app
+- **C.** Keeping the brief, knowledge, envelope and checks in owned files
+- **D.** Turn memory on in the new app and review it so it records old habits
 
 **4.** In a capstone run, which order of work is right? *Choose one.*
 
-- **A.** Any order is fine
-- **B.** Run first, then write the brief and checks
-- **C.** Brief, knowledge, envelope and review contract first, then the run, then the review
-- **D.** Review first
+- **A.** Run first to see what is possible, then write the brief and checks
+- **B.** Brief, knowledge, envelope and checks first; then run; then review
+- **C.** Brief first, then the run, then review and write the checks to match
+- **D.** Run and review together, writing the brief as the work goes along
 
 **5.** For a capstone job, a learner writes the brief after running the worker, to match what it did. What's wrong? *Choose one.*
 
-- **A.** Briefs are optional
-- **B.** Nothing
-- **C.** The worker should write the brief
-- **D.** The brief must come first, so the result is judged against what was asked, not fitted to it
+- **A.** The brief must come first, so the result is judged against it
+- **B.** Nothing, as long as the brief describes the result accurately
+- **C.** The worker should have written the brief: it knows the job
+- **D.** A colleague should have written the brief, not the learner
 
 **6.** A capstone job has three parts: collect data, calculate totals, and draft a letter. Which approach fits best? *Choose one.*
 
-- **A.** Do the letter first
-- **B.** Decompose into three steps, each with its own input, output and check
-- **C.** One prompt for all three
-- **D.** Skip the calculation and let the letter estimate
+- **A.** One detailed prompt for all three parts, with a review at the end
+- **B.** Draft the letter first, then fill in the totals once known
+- **C.** Let the letter estimate the totals, to save a separate step
+- **D.** Three steps, each with its own input, output and check
 
 **7.** A job needs exact sums over 2,000 rows. Which capability fits best? *Choose one.*
 
-- **A.** The model's mental arithmetic in a chat
-- **B.** A web search
-- **C.** Code execution or a spreadsheet, so the sums are computed, not predicted
-- **D.** Image generation
+- **A.** Code execution or a spreadsheet, so sums are computed
+- **B.** A capable model at high effort, adding up in the chat
+- **C.** A web search for a calculator that handles large lists
+- **D.** Project knowledge holding the rows, so the model reads them
 
 **8.** A learner rebuilds a capstone from their own job. Which data is acceptable? *Choose one.*
 
-- **A.** Data made up from scratch for the exercise
-- **B.** A colleague's spreadsheet
-- **C.** Last year's real figures
-- **D.** Real client data with names changed
+- **A.** Real client data with every name changed
+- **B.** A colleague's spreadsheet, with their permission
+- **C.** Data made up from scratch for the exercise
+- **D.** Last year's real figures, with totals rounded
 
 **9.** Which TWO belong in the capstone's audit pack? *Choose two.*
 
-- **A.** The worker's own grade of its work
-- **B.** Who signs the result before it is used
-- **C.** A note that the output looked right
-- **D.** Links to the brief, knowledge, envelope and review contract
+- **A.** Links to the brief, knowledge, envelope and contract
+- **B.** The worker's own grade of its finished work
+- **C.** Who signs the result before it is used
+- **D.** A note from the learner that the output looked right
 
 **10.** The capstone worker hits a step needing a quick search and a long careful report. Which model choice fits best? *Choose one.*
 
-- **A.** Whatever loads first
-- **B.** A model with enough capability for the report, and a lighter one only if the quick step is separate
-- **C.** The fastest model for everything
-- **D.** The oldest model
+- **A.** The fastest model for both steps, so the job finishes sooner
+- **B.** The most capable model for the quick search: it comes first
+- **C.** Whichever model is the app's default, to keep the setup simple
+- **D.** A capable model for the report, a lighter one for a separate search
 
 ### Answers
 
 <details>
 <summary>Open the answers only after you have answered all ten</summary>
 
-**1. C.** An audit pack lets someone who wasn't there check from brief to result. *Domain 2: Output Evaluation and Quality Control. Read:* [Part II: the part capstone](https://agentfactory.panaversity.org/managing-ai-workers/overview/#the-part-capstone)
+**1. A.** An audit pack (the brief, knowledge, envelope, review contract, run record and a one-page guide) lets someone who wasn't there check from brief to result. The output alone (B), a screenshot (C) or an account (D) can't be checked step by step. *Domain 2: Output Evaluation and Quality Control. Read:* [Part II: the part capstone](https://agentfactory.panaversity.org/managing-ai-workers/overview/#the-part-capstone)
 
-**2. A.** The commit history proves the order of work. *Domain 2: Output Evaluation and Quality Control. Read:* [Part II: the part capstone](https://agentfactory.panaversity.org/managing-ai-workers/overview/#the-part-capstone)
+**2. D.** The commit history proves the order of work. A typed date (A) and a note (B) can be written later, and the worker (C) isn't a record. *Domain 2: Output Evaluation and Quality Control. Read:* [Part II: the part capstone](https://agentfactory.panaversity.org/managing-ai-workers/overview/#the-part-capstone)
 
-**3. B.** Portability comes from owned files that any runtime can read. *Domain 5: Configuration and Knowledge Management. Read:* [Part II: the part capstone](https://agentfactory.panaversity.org/managing-ai-workers/overview/#the-part-capstone)
+**3. C.** Portability comes from owned files that any runtime can read. The model (A) is rented, and chat history (B) and memory, even reviewed (D), aren't a definition of the work. *Domain 5: Configuration and Knowledge Management. Read:* [Part II: the part capstone](https://agentfactory.panaversity.org/managing-ai-workers/overview/#the-part-capstone)
 
-**4. C.** Set up first, then run, then review against the agreed checks. *Domain 4: Workflow Design and Integration. Read:* [Part II: the part capstone](https://agentfactory.panaversity.org/managing-ai-workers/overview/#the-part-capstone)
+**4. B.** Set up first, then run, then review against the agreed checks. Writing the brief or checks after the run starts (A, C, D) lets them fit the result. *Domain 4: Workflow Design and Integration. Read:* [Part II: the part capstone](https://agentfactory.panaversity.org/managing-ai-workers/overview/#the-part-capstone)
 
-**5. D.** The order is the evidence. (A) and (B) skip it, and (C) hands the brief to the worker. *Domain 1: Task Definition and Prompting. Read:* [5.1 Write the brief, part by part](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/four-parts/)
+**5. A.** The order is the evidence: a brief written after the run is fitted to it. An accurate description (B) isn't a brief, and the worker (C) or a colleague (D) doesn't fix the order. *Domain 1: Task Definition and Prompting. Read:* [5.1 Write the brief, part by part](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/four-parts/)
 
-**6. B.** Decomposing gives each part a check. (C) mixes them, (A) is out of order, and (D) invents figures. *Domain 1: Task Definition and Prompting. Read:* [5.3 Decompose complex requests](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/decompose/)
+**6. D.** Decomposing gives each part a check. One prompt with a final review (A) mixes them, drafting first (B) is out of order, and estimating (C) invents figures. *Domain 1: Task Definition and Prompting. Read:* [5.3 Decompose complex requests](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/decompose/)
 
-**7. C.** Exact arithmetic should be computed. (A) predicts numbers, and (B) and (D) are the wrong tool. *Domain 3: Capability, Model, and Context Selection. Read:* [2.4 Choosing a surface and a model](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/surface-and-model/)
+**7. A.** Exact arithmetic should be computed, not predicted (B). A web search (C) is the wrong tool, and project knowledge (D) lets the model read the rows, not add them up. *Domain 3: Capability, Model, and Context Selection. Read:* [2.4 Choosing a surface and a model](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/surface-and-model/)
 
-**8. A.** Only made-up data is safe here. Renaming (D) and real data (B, C) still expose people. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.2 Can this data go in, and by which route?](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/can-this-data-go-in/)
+**8. C.** Only made-up data is safe here. Renaming (A), a colleague's file (B) and rounded real figures (D) still expose real people and businesses. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.2 Can this data go in, and by which route?](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/can-this-data-go-in/)
 
-**9. B, D.** An auditor needs the files and the signer. (A) and (C) are not evidence. *Domain 5: Configuration and Knowledge Management. Read:* [10.5 The first hour, the policy and the record](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/organizational-policy/)
+**9. A, C.** An auditor needs the files and the signer. The worker's grade (B) and a note that it looked right (D) are not evidence. *Domain 5: Configuration and Knowledge Management. Read:* [10.5 The first hour, the policy and the record](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/organizational-policy/)
 
-**10. B.** Match the model to each job. (C) under-powers the report, and (A) and (D) aren't choices. *Domain 3: Capability, Model, and Context Selection. Read:* [Which model for which job](https://agentfactory.panaversity.org/claude-and-chatgpt-2/tour/which-model/)
+**10. D.** Match the model to each job. The fastest model (A) under-powers the report, the strongest on the search (B) is wasted, and the default (C) isn't a choice. *Domain 3: Capability, Model, and Context Selection. Read:* [Which model for which job](https://agentfactory.panaversity.org/claude-and-chatgpt-2/tour/which-model/)
 
 </details>
 
